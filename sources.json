@@ -1,6 +1,46 @@
 [
   {
     "group": "discovery",
+    "name": "Kırklareli PDF keşfi",
+    "url": "https://kariyeragaci.com/kamu-isci-alimi/kirklareli/"
+  },
+  {
+    "group": "discovery",
+    "name": "Edirne PDF keşfi",
+    "url": "https://kariyeragaci.com/kamu-isci-alimi/edirne/"
+  },
+  {
+    "group": "discovery",
+    "name": "Tekirdağ PDF keşfi",
+    "url": "https://kariyeragaci.com/kamu-isci-alimi/tekirdag/"
+  },
+  {
+    "group": "bakanlik_alternatif",
+    "name": "Enerji Bakanlığı duyuru arşivi alternatif",
+    "url": "https://duyuru.enerji.gov.tr/medya-duyurular-liste"
+  },
+  {
+    "group": "bakanlik_alternatif",
+    "name": "Çevre Bakanlığı Personel GM ana sayfa",
+    "url": "https://personel.csb.gov.tr/"
+  },
+  {
+    "group": "trakya",
+    "name": "Uzunköprü Belediyesi duyuruları",
+    "url": "https://uzunkopru.bel.tr/duyurular/"
+  },
+  {
+    "group": "trakya",
+    "name": "Uzunköprü Personel Ltd. ana sayfa",
+    "url": "https://personel.uzunkopru.bel.tr/"
+  },
+  {
+    "group": "trakya",
+    "name": "Edirne Belediyesi duyuruları",
+    "url": "https://edirne.bel.tr/gundem/duyurular"
+  },
+  {
+    "group": "discovery",
     "name": "Kariyer Ağacı — yalnız resmî PDF bağlantısı keşfi",
     "url": "https://kariyeragaci.com/kamu-isci-alimi/"
   },
