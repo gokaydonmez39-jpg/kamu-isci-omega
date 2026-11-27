@@ -1,3 +1,3 @@
 # Kamu İşçi Bildirim Merkezi Ω
 
-Kamuya açık resmî ilan kaynakları için bağımsız araştırma motoru. Adaylar asıl ilan belgesi ile doğrulanmalıdır. Kişisel veri ve gizli anahtar yayımlanmaz. Bu depo yalnızca Kamu İşçi Merkezi içindir.
+Ayrı, ücretsiz standart GitHub Actions çalıştırıcısı ile saatlik kamu ilanı aday keşfi. 112 başlangıç rotası (81 il sağlık, 17 bakanlık ve diğer kaynaklar). SQLite kalıcı durum, `current.json` okunabilir çıktı. Adaylar kesin ilan değildir; resmi belge, güncellik, başvuru koşulu ve tarih ayrıca doğrulanır. İlk sayfa PARTIAL, dinamik filtre ve sayfalama tam kabul değildir. Ham PDF/metin, aday kişisel verileri ve sırlar saklanmaz; genel ilan bağlantıları, durum, belge hash'i ve önceden gözden geçirilmiş başlangıç ilanları saklanır. Bu depo yalnız Kamu İşçi sistemi içindir. ChatGPT bildirim görevi ayrı çalışır; doğrudan push API yoktur. Ücretsiz standart public runner, GitHub zamanlama gecikmeleri ve politikaları geçerlidir.

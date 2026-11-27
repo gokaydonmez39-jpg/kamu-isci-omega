@@ -1,0 +1,32 @@
+[
+  {
+    "id": "pinarhisar-personel-hasta-bakim-2026-11-17",
+    "employer": "Pınarhisar Belediyesi Personel Ltd. Şti.",
+    "role": "Hasta bakım teknikeri",
+    "province": "Kırklareli",
+    "district": "Pınarhisar",
+    "count": 2,
+    "start": "2026-11-18",
+    "end": "2026-12-14",
+    "method": "Belediye hizmet binasına şahsen, mesai saatleri içinde",
+    "conditions": "İlgili önlisans, en az 5 yıl deneyim, 1 erkek ve 1 kadın; daimi. Mülakat 15 Aralık 15.00. Kesin son başvuru saati belirtilmemiş.",
+    "source": "https://www.iskur.gov.tr/medya/3ltcs3am/k%C4%B1rklareli-p%C4%B1narhisar-belediyesi-personel-hizmetleri-ltd-%C5%9Fti-2-3-3.pdf",
+    "reviewed_at": "2026-11-27",
+    "review_basis": "Önceki denetim kaydı; sonradan iptal/uzatma teyidi yok."
+  },
+  {
+    "id": "pinarhisar-personel-fizyoterapist-2026-11-17",
+    "employer": "Pınarhisar Belediyesi Personel Ltd. Şti.",
+    "role": "Fizyoterapist",
+    "province": "Kırklareli",
+    "district": "Pınarhisar",
+    "count": 1,
+    "start": "2026-11-18",
+    "end": "2026-12-14",
+    "method": "Belediye hizmet binasına şahsen, mesai saatleri içinde",
+    "conditions": "İlgili lisans, en az 10 yıl deneyim, erkek; daimi. Mülakat 15 Aralık 15.00. Kesin son başvuru saati belirtilmemiş.",
+    "source": "https://www.iskur.gov.tr/medya/lmzkiocm/k%C4%B1rklareli-p%C4%B1narhisar-belediyesi-personel-hizmetleri-ltd-%C5%9Fti-2-3-3.pdf",
+    "reviewed_at": "2026-11-27",
+    "review_basis": "Önceki denetim kaydı; sonradan iptal/uzatma teyidi yok."
+  }
+]

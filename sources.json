@@ -1,0 +1,562 @@
+[
+  {
+    "group": "saglik_merkez",
+    "name": "YHGM",
+    "url": "https://yhgm.saglik.gov.tr/TR-10084/duyurular.html"
+  },
+  {
+    "group": "saglik_merkez",
+    "name": "KHGM",
+    "url": "https://khgm.saglik.gov.tr/"
+  },
+  {
+    "group": "trakya",
+    "name": "Kırklareli Belediyesi",
+    "url": "https://kirklareli.bel.tr/duyurular?tip=duyuru"
+  },
+  {
+    "group": "trakya",
+    "name": "Lüleburgaz Belediyesi",
+    "url": "https://luleburgaz.bel.tr/duyurular?page=1"
+  },
+  {
+    "group": "trakya",
+    "name": "Pınarhisar Belediyesi",
+    "url": "https://www.pinarhisar.bel.tr/haberler/duyurular/1/"
+  },
+  {
+    "group": "trakya",
+    "name": "Meriç Belediyesi",
+    "url": "https://meric.bel.tr/duyurular.php"
+  },
+  {
+    "group": "trakya",
+    "name": "Uzunköprü Personel Ltd.",
+    "url": "https://personel.uzunkopru.bel.tr/ilan-ve-duyurular/"
+  },
+  {
+    "group": "iskur",
+    "name": "Kurum dışı",
+    "url": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/"
+  },
+  {
+    "group": "iskur",
+    "name": "e-Şube",
+    "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Sağlık",
+    "url": "https://saglik.gov.tr/TR-99316/personel-duyurulari.html"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Adalet",
+    "url": "https://pgm.adalet.gov.tr/Home/TumHaberler/1"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Aile ve Sosyal Hizmetler",
+    "url": "https://www.aile.gov.tr/pgm/duyurular/"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Çalışma ve Sosyal Güvenlik",
+    "url": "https://www.csgb.gov.tr/duyurular"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Çevre, Şehircilik ve İklim Değişikliği",
+    "url": "https://personel.csb.gov.tr/duyurular"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Dışişleri",
+    "url": "https://kariyer.mfa.gov.tr/duyurular/Duyurular.html"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Enerji ve Tabii Kaynaklar",
+    "url": "https://www.enerji.gov.tr/medya-duyurular-liste"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Gençlik ve Spor",
+    "url": "https://www.gsb.gov.tr/tr/duyurular"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Hazine ve Maliye",
+    "url": "https://www.hmb.gov.tr/kategori/personel-genel-mudurlugu"
+  },
+  {
+    "group": "bakanlik",
+    "name": "İçişleri",
+    "url": "https://www.icisleri.gov.tr/duyurular"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Kültür ve Turizm",
+    "url": "https://pgm.ktb.gov.tr/TR-15294/duyurular.html"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Millî Eğitim",
+    "url": "https://personel.meb.gov.tr/"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Millî Savunma",
+    "url": "https://personeltemin.msb.gov.tr/"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Sanayi ve Teknoloji",
+    "url": "https://www.sanayi.gov.tr/medya/duyurular/liste"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Tarım ve Orman",
+    "url": "https://www.tarimorman.gov.tr/PERGEM/Sayfalar/Arsiv.aspx?Liste=Duyuru"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Ticaret",
+    "url": "https://personel.ticaret.gov.tr/duyurular"
+  },
+  {
+    "group": "bakanlik",
+    "name": "Ulaştırma ve Altyapı",
+    "url": "https://www.uab.gov.tr/duyurular/"
+  },
+  {
+    "group": "ulusal",
+    "name": "Resmî Gazete",
+    "url": "https://www.resmigazete.gov.tr/"
+  },
+  {
+    "group": "ulusal",
+    "name": "SBB kamu ilan",
+    "url": "https://kamuilan.sbb.gov.tr/"
+  },
+  {
+    "group": "ulusal",
+    "name": "İlan.gov.tr",
+    "url": "https://www.ilan.gov.tr/"
+  },
+  {
+    "group": "ulusal",
+    "name": "TBB il belediyeleri",
+    "url": "https://www.tbb.gov.tr/tr/il-belediyeleri"
+  },
+  {
+    "group": "ulusal",
+    "name": "TBB bağlı idareler",
+    "url": "https://www.tbb.gov.tr/tr/bagli-idareler"
+  },
+  {
+    "group": "il_saglik_alternatif",
+    "name": "Aksaray",
+    "url": "https://aksarayism.saglik.gov.tr/siteagaci"
+  },
+  {
+    "group": "il_saglik_alternatif",
+    "name": "Diyarbakır",
+    "url": "https://diyarbakirism.saglik.gov.tr/siteagaci"
+  },
+  {
+    "group": "il_saglik_alternatif",
+    "name": "Isparta",
+    "url": "https://ispartaism.saglik.gov.tr/siteagaci"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Adana",
+    "url": "https://adanaism.saglik.gov.tr/TR-115224/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Adıyaman",
+    "url": "https://adiyamanism.saglik.gov.tr/TR-41977/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Afyonkarahisar",
+    "url": "https://afyonism.saglik.gov.tr/TR-15256/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Ağrı",
+    "url": "https://agriism.saglik.gov.tr/TR%2C42164/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Amasya",
+    "url": "https://amasyaism.saglik.gov.tr/TR-46346/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Ankara",
+    "url": "https://ankaraism.saglik.gov.tr/TR-60724/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Antalya",
+    "url": "https://antalyaism.saglik.gov.tr/tr-223570/ana-duyurular.html?Sayfa=1"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Artvin",
+    "url": "https://artvinism.saglik.gov.tr/TR-38385/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Aydın",
+    "url": "https://aydinism.saglik.gov.tr/TR%2C2564/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Balıkesir",
+    "url": "https://balikesirism.saglik.gov.tr/TR%2C18307/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bartın",
+    "url": "https://bartinism.saglik.gov.tr/TR-55511/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Batman",
+    "url": "https://batmanism.saglik.gov.tr/TR-280503/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bayburt",
+    "url": "https://bayburtism.saglik.gov.tr/TR-19558/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bilecik",
+    "url": "https://bilecikism.saglik.gov.tr/TR%2C17647/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bingöl",
+    "url": "https://bingolism.saglik.gov.tr/TR-230372/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bolu",
+    "url": "https://boluism.saglik.gov.tr/TR-1526/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Burdur",
+    "url": "https://burdurism.saglik.gov.tr/TR-182673/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bursa",
+    "url": "https://bursaism.saglik.gov.tr/TR-15526/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Çanakkale",
+    "url": "https://canakkaleism.saglik.gov.tr/TR-34848/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Edirne",
+    "url": "https://edirneism.saglik.gov.tr/TR%2C22920/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kırklareli",
+    "url": "https://kirklareliism.saglik.gov.tr/TR-18190/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Tekirdağ",
+    "url": "https://tekirdagism.saglik.gov.tr/TR-817/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Bitlis",
+    "url": "https://bitlisism.saglik.gov.tr/TR%2C22178/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Çorum",
+    "url": "https://corumism.saglik.gov.tr/TR-486/duyurular.html?Sayfa=1"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Denizli",
+    "url": "https://denizliism.saglik.gov.tr/TR-782/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Düzce",
+    "url": "https://duzceism.saglik.gov.tr/TR-23963/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Elazığ",
+    "url": "https://elazigism.saglik.gov.tr/TR-51373/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Erzincan",
+    "url": "https://erzincanism.saglik.gov.tr/TR-11360/duyurular.html?Sayfa=1"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Erzurum",
+    "url": "https://erzurumism.saglik.gov.tr/TR-98089/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Eskişehir",
+    "url": "https://eskisehirism.saglik.gov.tr/TR-39558/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Gaziantep",
+    "url": "https://gaziantepism.saglik.gov.tr/TR-94226/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Giresun",
+    "url": "https://giresunism.saglik.gov.tr/TR-22137/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Gümüşhane",
+    "url": "https://gumushaneism.saglik.gov.tr/TR%2C54153/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Hakkâri",
+    "url": "https://hakkariism.saglik.gov.tr/TR-18211/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Hatay",
+    "url": "https://hatayism.saglik.gov.tr/TR%2C19504/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Iğdır",
+    "url": "https://igdirism.saglik.gov.tr/TR-33778/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "İstanbul",
+    "url": "https://istanbulism.saglik.gov.tr/TR-50334/duyurular.html?Sayfa=1"
+  },
+  {
+    "group": "il_saglik",
+    "name": "İzmir",
+    "url": "https://izmirism.saglik.gov.tr/TR-136621/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Karabük",
+    "url": "https://karabukism.saglik.gov.tr/TR-17077/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Karaman",
+    "url": "https://karamanism.saglik.gov.tr/TR-11558/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kars",
+    "url": "https://karsism.saglik.gov.tr/TR-11496/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kastamonu",
+    "url": "https://kastamonuism.saglik.gov.tr/TR-21077/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kayseri",
+    "url": "https://kayseriism.saglik.gov.tr/TR%2C19615/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kilis",
+    "url": "https://kilisism.saglik.gov.tr/TR-23716/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kırşehir",
+    "url": "https://kirsehirism.saglik.gov.tr/TR-79596/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kocaeli",
+    "url": "https://kocaeliism.saglik.gov.tr/TR-34573/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Konya",
+    "url": "https://konyaism.saglik.gov.tr/TR-56237/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kütahya",
+    "url": "https://kutahyaism.saglik.gov.tr/TR%2C46022/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Malatya",
+    "url": "https://malatyaism.saglik.gov.tr/TR-44098/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Manisa",
+    "url": "https://manisaism.saglik.gov.tr/TR%2C21843/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Mardin",
+    "url": "https://mardinism.saglik.gov.tr/TR-43118/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Mersin",
+    "url": "https://mersinism.saglik.gov.tr/TR-368087/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Muğla",
+    "url": "https://muglaism.saglik.gov.tr/TR%2C41098/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Muş",
+    "url": "https://musism.saglik.gov.tr/TR-17838/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Nevşehir",
+    "url": "https://nevsehirism.saglik.gov.tr/TR-49895/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Niğde",
+    "url": "https://nigdeism.saglik.gov.tr/TR-30548/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Ordu",
+    "url": "https://orduism.saglik.gov.tr/TR%2C51109/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Osmaniye",
+    "url": "https://osmaniyeism.saglik.gov.tr/TR%2C194102/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Rize",
+    "url": "https://rizeism.saglik.gov.tr/TR-201169/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Samsun",
+    "url": "https://samsunism.saglik.gov.tr/TR-47812/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Siirt",
+    "url": "https://siirtism.saglik.gov.tr/TR-18035/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Sinop",
+    "url": "https://sinopism.saglik.gov.tr/TR-16804/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Sakarya",
+    "url": "https://sakaryaism.saglik.gov.tr/TR-20577/duyuru.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Şırnak",
+    "url": "https://sirnakism.saglik.gov.tr/TR-364178/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Uşak",
+    "url": "https://usakism.saglik.gov.tr/TR-2174/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Zonguldak",
+    "url": "https://zonguldakism.saglik.gov.tr/TR-15094/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Şanlıurfa",
+    "url": "https://sanliurfaism.saglik.gov.tr/TR-23211/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Yalova",
+    "url": "https://yalovaism.saglik.gov.tr/TR%2C49249/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Tokat",
+    "url": "https://tokatism.saglik.gov.tr/TR-23605/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Sivas",
+    "url": "https://sivasism.saglik.gov.tr/TR%2C1933/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Yozgat",
+    "url": "https://yozgatism.saglik.gov.tr/TR-17451/duyurular-ilanlar.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Van",
+    "url": "https://vanism.saglik.gov.tr/TR%2C3691/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Ardahan",
+    "url": "https://ardahanism.saglik.gov.tr/TR%2C19133/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kırıkkale",
+    "url": "https://kirikkaleism.saglik.gov.tr/TR-36151/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Çankırı",
+    "url": "https://cankirism.saglik.gov.tr/TR-205107/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Kahramanmaraş",
+    "url": "https://kahramanmarasism.saglik.gov.tr/TR%2C17813/kurumsal-duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Tunceli",
+    "url": "https://tunceliism.saglik.gov.tr/TR-64088/duyurular.html"
+  },
+  {
+    "group": "il_saglik",
+    "name": "Trabzon",
+    "url": "https://trabzonism.saglik.gov.tr/TR-89731/duyurular.html"
+  }
+]
