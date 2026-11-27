@@ -30,13 +30,11 @@ jobs:
       - name: Initialize persistent state
         run: |
           python -m py_compile radar.py
-          if [ ! -f radar.sqlite ]; then
-            python radar.py import-reviewed verified_seed.json
-          fi
+          python radar.py import-reviewed verified_seed.json
       - name: Discover official announcements
         id: discovery
         continue-on-error: true
-        run: timeout --signal=TERM 18m python radar.py scan --workers 6 --max-docs 1
+        run: timeout --signal=TERM 18m python radar.py scan --workers 6 --max-docs 3
       - name: Export result
         if: always()
         run: python radar.py report
