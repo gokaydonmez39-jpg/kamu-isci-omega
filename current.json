@@ -1,803 +1,912 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-27T23:27:36+03:00",
+  "generated_at": "2026-11-27T23:31:43+03:00",
   "last_run": [
-    1,
-    "2026-11-27T23:26:55+03:00",
-    "2026-11-27T23:27:36+03:00"
+    2,
+    "2026-11-27T23:30:43+03:00",
+    "2026-11-27T23:31:43+03:00"
   ],
   "source_results": {
-    "PARTIAL": 108,
-    "ERROR": 4
+    "PARTIAL": 107,
+    "ERROR": 6
   },
-  "source_target": 112,
+  "source_target": 113,
   "observations": [
     {
       "source": "Adalet",
       "url": "https://pgm.adalet.gov.tr/Home/TumHaberler/1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:59+03:00"
+      "seen": "2026-11-27T23:30:49+03:00"
     },
     {
       "source": "Adana",
       "url": "https://adanaism.saglik.gov.tr/TR-115224/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:07+03:00"
+      "seen": "2026-11-27T23:31:07+03:00"
     },
     {
       "source": "Adıyaman",
       "url": "https://adiyamanism.saglik.gov.tr/TR-41977/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:08+03:00"
+      "seen": "2026-11-27T23:31:09+03:00"
     },
     {
       "source": "Afyonkarahisar",
       "url": "https://afyonism.saglik.gov.tr/TR-15256/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:10+03:00"
+      "seen": "2026-11-27T23:31:09+03:00"
     },
     {
       "source": "Aile ve Sosyal Hizmetler",
       "url": "https://www.aile.gov.tr/pgm/duyurular/",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 4 document(s) deferred.",
-      "seen": "2026-11-27T23:27:03+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:30:50+03:00"
     },
     {
       "source": "Aksaray",
       "url": "https://aksarayism.saglik.gov.tr/siteagaci",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:16+03:00"
+      "seen": "2026-11-27T23:31:07+03:00"
     },
     {
       "source": "Amasya",
       "url": "https://amasyaism.saglik.gov.tr/TR-46346/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:11+03:00"
+      "seen": "2026-11-27T23:31:10+03:00"
     },
     {
       "source": "Ankara",
       "url": "https://ankaraism.saglik.gov.tr/TR-60724/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:12+03:00"
+      "seen": "2026-11-27T23:31:10+03:00"
     },
     {
       "source": "Antalya",
       "url": "https://antalyaism.saglik.gov.tr/tr-223570/ana-duyurular.html?Sayfa=1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:12+03:00"
+      "seen": "2026-11-27T23:31:11+03:00"
     },
     {
       "source": "Ardahan",
       "url": "https://ardahanism.saglik.gov.tr/TR%2C19133/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:33+03:00"
+      "seen": "2026-11-27T23:31:28+03:00"
     },
     {
       "source": "Artvin",
       "url": "https://artvinism.saglik.gov.tr/TR-38385/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:13+03:00"
+      "seen": "2026-11-27T23:31:11+03:00"
     },
     {
       "source": "Aydın",
       "url": "https://aydinism.saglik.gov.tr/TR%2C2564/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:15+03:00"
+      "seen": "2026-11-27T23:31:12+03:00"
     },
     {
       "source": "Ağrı",
       "url": "https://agriism.saglik.gov.tr/TR%2C42164/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:10+03:00"
+      "seen": "2026-11-27T23:31:10+03:00"
     },
     {
       "source": "Balıkesir",
       "url": "https://balikesirism.saglik.gov.tr/TR%2C18307/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:15+03:00"
+      "seen": "2026-11-27T23:31:11+03:00"
     },
     {
       "source": "Bartın",
       "url": "https://bartinism.saglik.gov.tr/TR-55511/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:15+03:00"
+      "seen": "2026-11-27T23:31:11+03:00"
     },
     {
       "source": "Batman",
       "url": "https://batmanism.saglik.gov.tr/TR-280503/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:16+03:00"
+      "seen": "2026-11-27T23:31:12+03:00"
     },
     {
       "source": "Bayburt",
       "url": "https://bayburtism.saglik.gov.tr/TR-19558/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:16+03:00"
+      "seen": "2026-11-27T23:31:12+03:00"
     },
     {
       "source": "Bilecik",
       "url": "https://bilecikism.saglik.gov.tr/TR%2C17647/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:17+03:00"
+      "seen": "2026-11-27T23:31:12+03:00"
     },
     {
       "source": "Bingöl",
       "url": "https://bingolism.saglik.gov.tr/TR-230372/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:17+03:00"
+      "seen": "2026-11-27T23:31:13+03:00"
     },
     {
       "source": "Bitlis",
       "url": "https://bitlisism.saglik.gov.tr/TR%2C22178/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:19+03:00"
+      "seen": "2026-11-27T23:31:15+03:00"
     },
     {
       "source": "Bolu",
       "url": "https://boluism.saglik.gov.tr/TR-1526/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:17+03:00"
+      "seen": "2026-11-27T23:31:13+03:00"
     },
     {
       "source": "Burdur",
       "url": "https://burdurism.saglik.gov.tr/TR-182673/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:18+03:00"
+      "seen": "2026-11-27T23:31:14+03:00"
     },
     {
       "source": "Bursa",
       "url": "https://bursaism.saglik.gov.tr/TR-15526/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:19+03:00"
+      "seen": "2026-11-27T23:31:16+03:00"
     },
     {
       "source": "Denizli",
       "url": "https://denizliism.saglik.gov.tr/TR-782/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:20+03:00"
+      "seen": "2026-11-27T23:31:16+03:00"
     },
     {
       "source": "Diyarbakır",
       "url": "https://diyarbakirism.saglik.gov.tr/siteagaci",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 13 document(s) deferred.",
-      "seen": "2026-11-27T23:27:17+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:11+03:00"
     },
     {
       "source": "Düzce",
       "url": "https://duzceism.saglik.gov.tr/TR-23963/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:21+03:00"
+      "seen": "2026-11-27T23:31:18+03:00"
     },
     {
       "source": "Dışişleri",
       "url": "https://kariyer.mfa.gov.tr/duyurular/Duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:00+03:00"
+      "seen": "2026-11-27T23:30:50+03:00"
     },
     {
       "source": "Edirne",
       "url": "https://edirneism.saglik.gov.tr/TR%2C22920/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:18+03:00"
+      "seen": "2026-11-27T23:31:14+03:00"
     },
     {
       "source": "Elazığ",
       "url": "https://elazigism.saglik.gov.tr/TR-51373/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:20+03:00"
+      "seen": "2026-11-27T23:31:16+03:00"
     },
     {
       "source": "Enerji ve Tabii Kaynaklar",
       "url": "https://www.enerji.gov.tr/medya-duyurular-liste",
-      "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:02+03:00"
+      "state": "ERROR",
+      "detail": "ConnectTimeout",
+      "seen": "2026-11-27T23:30:57+03:00"
     },
     {
       "source": "Erzincan",
       "url": "https://erzincanism.saglik.gov.tr/TR-11360/duyurular.html?Sayfa=1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:20+03:00"
+      "seen": "2026-11-27T23:31:17+03:00"
     },
     {
       "source": "Erzurum",
       "url": "https://erzurumism.saglik.gov.tr/TR-98089/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:21+03:00"
+      "seen": "2026-11-27T23:31:17+03:00"
     },
     {
       "source": "Eskişehir",
       "url": "https://eskisehirism.saglik.gov.tr/TR-39558/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:21+03:00"
+      "seen": "2026-11-27T23:31:18+03:00"
     },
     {
       "source": "Gaziantep",
       "url": "https://gaziantepism.saglik.gov.tr/TR-94226/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:21+03:00"
+      "seen": "2026-11-27T23:31:18+03:00"
     },
     {
       "source": "Gençlik ve Spor",
       "url": "https://www.gsb.gov.tr/tr/duyurular",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:01+03:00"
+      "seen": "2026-11-27T23:30:51+03:00"
     },
     {
       "source": "Giresun",
       "url": "https://giresunism.saglik.gov.tr/TR-22137/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:23+03:00"
+      "seen": "2026-11-27T23:31:19+03:00"
     },
     {
       "source": "Gümüşhane",
       "url": "https://gumushaneism.saglik.gov.tr/TR%2C54153/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:22+03:00"
+      "seen": "2026-11-27T23:31:19+03:00"
     },
     {
       "source": "Hakkâri",
       "url": "https://hakkariism.saglik.gov.tr/TR-18211/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:22+03:00"
+      "seen": "2026-11-27T23:31:19+03:00"
     },
     {
       "source": "Hatay",
       "url": "https://hatayism.saglik.gov.tr/TR%2C19504/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:23+03:00"
+      "seen": "2026-11-27T23:31:19+03:00"
     },
     {
       "source": "Hazine ve Maliye",
       "url": "https://www.hmb.gov.tr/kategori/personel-genel-mudurlugu",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:01+03:00"
+      "seen": "2026-11-27T23:30:52+03:00"
     },
     {
       "source": "Isparta",
       "url": "https://ispartaism.saglik.gov.tr/siteagaci",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 5 document(s) deferred.",
-      "seen": "2026-11-27T23:27:17+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:09+03:00"
     },
     {
       "source": "Iğdır",
       "url": "https://igdirism.saglik.gov.tr/TR-33778/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:24+03:00"
+      "seen": "2026-11-27T23:31:19+03:00"
     },
     {
       "source": "KHGM",
       "url": "https://khgm.saglik.gov.tr/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:58+03:00"
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "source": "Kahramanmaraş",
       "url": "https://kahramanmarasism.saglik.gov.tr/TR%2C17813/kurumsal-duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:33+03:00"
+      "seen": "2026-11-27T23:31:29+03:00"
     },
     {
       "source": "Karabük",
       "url": "https://karabukism.saglik.gov.tr/TR-17077/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:24+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
     },
     {
       "source": "Karaman",
       "url": "https://karamanism.saglik.gov.tr/TR-11558/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:24+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
+    },
+    {
+      "source": "Kariyer Ağacı — yalnız resmî PDF bağlantısı keşfi",
+      "url": "https://kariyeragaci.com/kamu-isci-alimi/",
+      "state": "PARTIAL",
+      "detail": "Third-party link discovery only; official PDF required. No deadline copied. 86 document(s) deferred.",
+      "seen": "2026-11-27T23:31:43+03:00"
     },
     {
       "source": "Kars",
       "url": "https://karsism.saglik.gov.tr/TR-11496/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:24+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
     },
     {
       "source": "Kastamonu",
       "url": "https://kastamonuism.saglik.gov.tr/TR-21077/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:25+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
     },
     {
       "source": "Kayseri",
       "url": "https://kayseriism.saglik.gov.tr/TR%2C19615/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:25+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Kilis",
       "url": "https://kilisism.saglik.gov.tr/TR-23716/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:26+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Kocaeli",
       "url": "https://kocaeliism.saglik.gov.tr/TR-34573/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:25+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Konya",
       "url": "https://konyaism.saglik.gov.tr/TR-56237/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:25+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Kurum dışı",
       "url": "https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified. Dynamic filter not certified.",
-      "seen": "2026-11-27T23:27:00+03:00"
+      "seen": "2026-11-27T23:30:50+03:00"
     },
     {
       "source": "Kültür ve Turizm",
       "url": "https://pgm.ktb.gov.tr/TR-15294/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:03+03:00"
+      "seen": "2026-11-27T23:30:54+03:00"
     },
     {
       "source": "Kütahya",
       "url": "https://kutahyaism.saglik.gov.tr/TR%2C46022/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:26+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Kırklareli",
       "url": "https://kirklareliism.saglik.gov.tr/TR-18190/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:18+03:00"
+      "seen": "2026-11-27T23:31:14+03:00"
     },
     {
       "source": "Kırklareli Belediyesi",
       "url": "https://kirklareli.bel.tr/duyurular?tip=duyuru",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:56+03:00"
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "source": "Kırıkkale",
       "url": "https://kirikkaleism.saglik.gov.tr/TR-36151/duyurular.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 1 document(s) deferred.",
-      "seen": "2026-11-27T23:27:33+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:28+03:00"
     },
     {
       "source": "Kırşehir",
       "url": "https://kirsehirism.saglik.gov.tr/TR-79596/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:25+03:00"
+      "seen": "2026-11-27T23:31:21+03:00"
     },
     {
       "source": "Lüleburgaz Belediyesi",
       "url": "https://luleburgaz.bel.tr/duyurular?page=1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:56+03:00"
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "source": "Malatya",
       "url": "https://malatyaism.saglik.gov.tr/TR-44098/duyurular.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 1 document(s) deferred.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:22+03:00"
     },
     {
       "source": "Manisa",
       "url": "https://manisaism.saglik.gov.tr/TR%2C21843/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "seen": "2026-11-27T23:31:22+03:00"
     },
     {
       "source": "Mardin",
       "url": "https://mardinism.saglik.gov.tr/TR-43118/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "seen": "2026-11-27T23:31:22+03:00"
     },
     {
       "source": "Meriç Belediyesi",
       "url": "https://meric.bel.tr/duyurular.php",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:56+03:00"
+      "seen": "2026-11-27T23:30:46+03:00"
     },
     {
       "source": "Mersin",
       "url": "https://mersinism.saglik.gov.tr/TR-368087/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "seen": "2026-11-27T23:31:23+03:00"
     },
     {
       "source": "Millî Eğitim",
       "url": "https://personel.meb.gov.tr/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:03+03:00"
+      "seen": "2026-11-27T23:30:52+03:00"
     },
     {
       "source": "Millî Savunma",
       "url": "https://personeltemin.msb.gov.tr/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:05+03:00"
+      "seen": "2026-11-27T23:30:54+03:00"
     },
     {
       "source": "Muğla",
       "url": "https://muglaism.saglik.gov.tr/TR%2C41098/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "seen": "2026-11-27T23:31:23+03:00"
     },
     {
       "source": "Muş",
       "url": "https://musism.saglik.gov.tr/TR-17838/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:28+03:00"
+      "seen": "2026-11-27T23:31:23+03:00"
     },
     {
       "source": "Nevşehir",
       "url": "https://nevsehirism.saglik.gov.tr/TR-49895/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:29+03:00"
+      "seen": "2026-11-27T23:31:24+03:00"
     },
     {
       "source": "Niğde",
       "url": "https://nigdeism.saglik.gov.tr/TR-30548/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:28+03:00"
+      "seen": "2026-11-27T23:31:24+03:00"
     },
     {
       "source": "Ordu",
       "url": "https://orduism.saglik.gov.tr/TR%2C51109/duyurular.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 3 document(s) deferred.",
-      "seen": "2026-11-27T23:27:29+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:24+03:00"
     },
     {
       "source": "Osmaniye",
       "url": "https://osmaniyeism.saglik.gov.tr/TR%2C194102/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:28+03:00"
+      "seen": "2026-11-27T23:31:24+03:00"
     },
     {
       "source": "Pınarhisar Belediyesi",
       "url": "https://www.pinarhisar.bel.tr/haberler/duyurular/1/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:57+03:00"
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "source": "Resmî Gazete",
       "url": "https://www.resmigazete.gov.tr/",
       "state": "ERROR",
       "detail": "ValueError",
-      "seen": "2026-11-27T23:27:05+03:00"
+      "seen": "2026-11-27T23:30:56+03:00"
     },
     {
       "source": "Rize",
       "url": "https://rizeism.saglik.gov.tr/TR-201169/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:29+03:00"
+      "seen": "2026-11-27T23:31:24+03:00"
     },
     {
       "source": "SBB kamu ilan",
       "url": "https://kamuilan.sbb.gov.tr/",
       "state": "ERROR",
       "detail": "HTTPError HTTP 403",
-      "seen": "2026-11-27T23:27:06+03:00"
+      "seen": "2026-11-27T23:30:58+03:00"
     },
     {
       "source": "Sakarya",
       "url": "https://sakaryaism.saglik.gov.tr/TR-20577/duyuru.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:29+03:00"
+      "seen": "2026-11-27T23:31:25+03:00"
     },
     {
       "source": "Samsun",
       "url": "https://samsunism.saglik.gov.tr/TR-47812/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:28+03:00"
+      "seen": "2026-11-27T23:31:25+03:00"
     },
     {
       "source": "Sanayi ve Teknoloji",
       "url": "https://www.sanayi.gov.tr/medya/duyurular/liste",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:04+03:00"
+      "seen": "2026-11-27T23:30:54+03:00"
     },
     {
       "source": "Sağlık",
       "url": "https://saglik.gov.tr/TR-99316/personel-duyurulari.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 3 document(s) deferred.",
-      "seen": "2026-11-27T23:26:59+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:30:47+03:00"
     },
     {
       "source": "Siirt",
       "url": "https://siirtism.saglik.gov.tr/TR-18035/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:30+03:00"
+      "seen": "2026-11-27T23:31:25+03:00"
     },
     {
       "source": "Sinop",
       "url": "https://sinopism.saglik.gov.tr/TR-16804/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:30+03:00"
+      "seen": "2026-11-27T23:31:25+03:00"
     },
     {
       "source": "Sivas",
       "url": "https://sivasism.saglik.gov.tr/TR%2C1933/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:31+03:00"
+      "seen": "2026-11-27T23:31:27+03:00"
     },
     {
       "source": "TBB bağlı idareler",
       "url": "https://www.tbb.gov.tr/tr/bagli-idareler",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:06+03:00"
+      "seen": "2026-11-27T23:30:59+03:00"
     },
     {
       "source": "TBB il belediyeleri",
       "url": "https://www.tbb.gov.tr/tr/il-belediyeleri",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:06+03:00"
+      "seen": "2026-11-27T23:30:58+03:00"
     },
     {
       "source": "Tarım ve Orman",
       "url": "https://www.tarimorman.gov.tr/PERGEM/Sayfalar/Arsiv.aspx?Liste=Duyuru",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:05+03:00"
+      "seen": "2026-11-27T23:30:57+03:00"
     },
     {
       "source": "Tekirdağ",
       "url": "https://tekirdagism.saglik.gov.tr/TR-817/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:19+03:00"
+      "seen": "2026-11-27T23:31:15+03:00"
     },
     {
       "source": "Ticaret",
       "url": "https://personel.ticaret.gov.tr/duyurular",
-      "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 3 document(s) deferred.",
-      "seen": "2026-11-27T23:27:23+03:00"
+      "state": "ERROR",
+      "detail": "ConnectionError",
+      "seen": "2026-11-27T23:31:05+03:00"
     },
     {
       "source": "Tokat",
       "url": "https://tokatism.saglik.gov.tr/TR-23605/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:31+03:00"
+      "seen": "2026-11-27T23:31:27+03:00"
     },
     {
       "source": "Trabzon",
       "url": "https://trabzonism.saglik.gov.tr/TR-89731/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:36+03:00"
+      "seen": "2026-11-27T23:31:30+03:00"
     },
     {
       "source": "Tunceli",
       "url": "https://tunceliism.saglik.gov.tr/TR-64088/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:34+03:00"
+      "seen": "2026-11-27T23:31:29+03:00"
     },
     {
       "source": "Ulaştırma ve Altyapı",
       "url": "https://www.uab.gov.tr/duyurular/",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 4 document(s) deferred.",
-      "seen": "2026-11-27T23:27:09+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified. 2 document(s) deferred.",
+      "seen": "2026-11-27T23:31:12+03:00"
     },
     {
       "source": "Uzunköprü Personel Ltd.",
       "url": "https://personel.uzunkopru.bel.tr/ilan-ve-duyurular/",
       "state": "ERROR",
       "detail": "SSLError",
-      "seen": "2026-11-27T23:26:57+03:00"
+      "seen": "2026-11-27T23:30:46+03:00"
     },
     {
       "source": "Uşak",
       "url": "https://usakism.saglik.gov.tr/TR-2174/duyurular.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 5 document(s) deferred.",
-      "seen": "2026-11-27T23:27:31+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:27+03:00"
     },
     {
       "source": "Van",
       "url": "https://vanism.saglik.gov.tr/TR%2C3691/duyurular.html",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 3 document(s) deferred.",
-      "seen": "2026-11-27T23:27:34+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:31:28+03:00"
     },
     {
       "source": "YHGM",
       "url": "https://yhgm.saglik.gov.tr/TR-10084/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:26:57+03:00"
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "source": "Yalova",
       "url": "https://yalovaism.saglik.gov.tr/TR%2C49249/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:31+03:00"
+      "seen": "2026-11-27T23:31:27+03:00"
     },
     {
       "source": "Yozgat",
       "url": "https://yozgatism.saglik.gov.tr/TR-17451/duyurular-ilanlar.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:33+03:00"
+      "seen": "2026-11-27T23:31:29+03:00"
     },
     {
       "source": "Zonguldak",
       "url": "https://zonguldakism.saglik.gov.tr/TR-15094/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:30+03:00"
+      "seen": "2026-11-27T23:31:26+03:00"
     },
     {
       "source": "e-Şube",
       "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified. Dynamic filter not certified.",
-      "seen": "2026-11-27T23:27:02+03:00"
+      "seen": "2026-11-27T23:30:48+03:00"
     },
     {
       "source": "Çalışma ve Sosyal Güvenlik",
       "url": "https://www.csgb.gov.tr/duyurular",
       "state": "PARTIAL",
-      "detail": "First page only; identity, freshness, pagination and filters not certified. 1 document(s) deferred.",
-      "seen": "2026-11-27T23:27:01+03:00"
+      "detail": "First page only; identity, freshness, pagination and filters not certified.",
+      "seen": "2026-11-27T23:30:50+03:00"
     },
     {
       "source": "Çanakkale",
       "url": "https://canakkaleism.saglik.gov.tr/TR-34848/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:19+03:00"
+      "seen": "2026-11-27T23:31:15+03:00"
     },
     {
       "source": "Çankırı",
       "url": "https://cankirism.saglik.gov.tr/TR-205107/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:33+03:00"
+      "seen": "2026-11-27T23:31:28+03:00"
     },
     {
       "source": "Çevre, Şehircilik ve İklim Değişikliği",
       "url": "https://personel.csb.gov.tr/duyurular",
       "state": "ERROR",
       "detail": "ConnectTimeout",
-      "seen": "2026-11-27T23:27:05+03:00"
+      "seen": "2026-11-27T23:30:55+03:00"
     },
     {
       "source": "Çorum",
       "url": "https://corumism.saglik.gov.tr/TR-486/duyurular.html?Sayfa=1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:27+03:00"
+      "seen": "2026-11-27T23:31:17+03:00"
     },
     {
       "source": "İlan.gov.tr",
       "url": "https://www.ilan.gov.tr/",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:06+03:00"
+      "seen": "2026-11-27T23:30:58+03:00"
     },
     {
       "source": "İstanbul",
       "url": "https://istanbulism.saglik.gov.tr/TR-50334/duyurular.html?Sayfa=1",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:23+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
     },
     {
       "source": "İzmir",
       "url": "https://izmirism.saglik.gov.tr/TR-136621/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:23+03:00"
+      "seen": "2026-11-27T23:31:20+03:00"
     },
     {
       "source": "İçişleri",
       "url": "https://www.icisleri.gov.tr/duyurular",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:03+03:00"
+      "seen": "2026-11-27T23:30:52+03:00"
     },
     {
       "source": "Şanlıurfa",
       "url": "https://sanliurfaism.saglik.gov.tr/TR-23211/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:31+03:00"
+      "seen": "2026-11-27T23:31:26+03:00"
     },
     {
       "source": "Şırnak",
       "url": "https://sirnakism.saglik.gov.tr/TR-364178/duyurular.html",
       "state": "PARTIAL",
       "detail": "First page only; identity, freshness, pagination and filters not certified.",
-      "seen": "2026-11-27T23:27:30+03:00"
+      "seen": "2026-11-27T23:31:25+03:00"
     }
   ],
   "jobs": [
+    {
+      "id": "eceabat-beden-2026-11-27",
+      "employer": "Eceabat Belediyesi Taşımacılık Ltd. Şti. (tam unvan formda)",
+      "role": "Beden işçisi (genel)",
+      "count": 1,
+      "province": "Çanakkale",
+      "district": "Eceabat",
+      "employment": "geçici",
+      "start": "2026-11-28",
+      "end": "2026-12-01",
+      "method": "Formdaki başvuru adresi: İsmetpaşa Mah., Ahmet Zeki Soydemir Sok., İtfaiye No:36 Eceabat; başvuru kanalı ve saatini kurumdan teyit et.",
+      "conditions": "Eceabat ikameti, kamu haklarından mahrum olmamak; mülakat 02.12 saat 10.00.",
+      "source": "https://www.iskur.gov.tr/medya/i4zk3sdg/doc09721020261127125343.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu görsel kontrol; iptal/uzatma ayrıca teyit.",
+      "status": "PLANLI"
+    },
+    {
+      "employer": "Ezine 22 Eylül Destek Turizm San. ve Tic. Ltd. Şti.",
+      "province": "Çanakkale",
+      "district": "Ezine",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "method": "Formdaki kurumsal e-posta adresine fotoğraflı CV, konuya meslek adı; kesin son saat belirtilmemiş.",
+      "source": "https://www.iskur.gov.tr/medya/onufe02q/rev-ezine-22-eyluel-destek-29-11-2026ilan-formu-006.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu; 4 sayfa görsel kontrol. İptal/uzatma ayrıca kontrol edilmeli.",
+      "employment": "daimi",
+      "id": "ezine-asci-yardimcisi-2026-11-27",
+      "role": "Aşçı yardımcısı",
+      "count": 1,
+      "conditions": "Ezine ikameti, emekliliğe hak kazanmamış olmak, diğer form şartları; mülakat 30.11 saat 10.30.",
+      "status": "BELGEYE GORE BASVURU DONEMI - fiili saat/iptal kontrolu gerekli"
+    },
+    {
+      "employer": "Ezine 22 Eylül Destek Turizm San. ve Tic. Ltd. Şti.",
+      "province": "Çanakkale",
+      "district": "Ezine",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "method": "Formdaki kurumsal e-posta adresine fotoğraflı CV, konuya meslek adı; kesin son saat belirtilmemiş.",
+      "source": "https://www.iskur.gov.tr/medya/onufe02q/rev-ezine-22-eyluel-destek-29-11-2026ilan-formu-006.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu; 4 sayfa görsel kontrol. İptal/uzatma ayrıca kontrol edilmeli.",
+      "employment": "daimi",
+      "id": "ezine-bulasikci-2026-11-27",
+      "role": "Bulaşıkçı (steward)",
+      "count": 2,
+      "conditions": "En az ilkokul/dengi okul, Ezine ikameti, emekliliğe hak kazanmamış olmak, diğer form şartları; mülakat 30.11 saat 08.30.",
+      "status": "BELGEYE GORE BASVURU DONEMI - fiili saat/iptal kontrolu gerekli"
+    },
+    {
+      "employer": "Ezine 22 Eylül Destek Turizm San. ve Tic. Ltd. Şti.",
+      "province": "Çanakkale",
+      "district": "Ezine",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "method": "Formdaki kurumsal e-posta adresine fotoğraflı CV, konuya meslek adı; kesin son saat belirtilmemiş.",
+      "source": "https://www.iskur.gov.tr/medya/onufe02q/rev-ezine-22-eyluel-destek-29-11-2026ilan-formu-006.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu; 4 sayfa görsel kontrol. İptal/uzatma ayrıca kontrol edilmeli.",
+      "employment": "daimi",
+      "id": "ezine-idari-2026-11-27",
+      "role": "İdari destek görevlisi",
+      "count": 1,
+      "conditions": "Ezine ikameti, emekliliğe hak kazanmamış olmak, diğer form şartları; mülakat 30.11 saat 10.00.",
+      "status": "BELGEYE GORE BASVURU DONEMI - fiili saat/iptal kontrolu gerekli"
+    },
+    {
+      "employer": "Ezine 22 Eylül Destek Turizm San. ve Tic. Ltd. Şti.",
+      "province": "Çanakkale",
+      "district": "Ezine",
+      "start": "2026-11-27",
+      "end": "2026-11-29",
+      "method": "Formdaki kurumsal e-posta adresine fotoğraflı CV, konuya meslek adı; kesin son saat belirtilmemiş.",
+      "source": "https://www.iskur.gov.tr/medya/onufe02q/rev-ezine-22-eyluel-destek-29-11-2026ilan-formu-006.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu; 4 sayfa görsel kontrol. İptal/uzatma ayrıca kontrol edilmeli.",
+      "employment": "daimi",
+      "id": "ezine-kulturel-2026-11-27",
+      "role": "Kültürel hizmet görevlisi",
+      "count": 1,
+      "conditions": "En az lisans, Ezine ikameti (ilan süresinde değişiklik kabul edilmez), emekli olmamak ve diğer form şartları; mülakat 30.11 saat 08.30.",
+      "status": "BELGEYE GORE BASVURU DONEMI - fiili saat/iptal kontrolu gerekli"
+    },
+    {
+      "id": "orbel-otopark-2026-11-27",
+      "employer": "ORBEL A.Ş.",
+      "role": "Otopark işçisi (yol kenarı)",
+      "count": 4,
+      "province": "Ordu",
+      "district": "Altınordu",
+      "employment": "geçici, 3 ay",
+      "start": "2026-11-28",
+      "end": "2026-11-29",
+      "method": "Formdaki kurumsal insan kaynakları e-posta adresine; kesin son saat belirtilmemiş.",
+      "conditions": "18 yaşını tamamlamış, 40 yaşını doldurmamış erkek, en az lise, B ehliyeti ve aktif araç kullanma, Altınordu'da ikamet ediyor veya edebilecek olmak, diğer form şartları.",
+      "source": "https://www.iskur.gov.tr/medya/qtinknae/orbel-a%C5%9F.pdf",
+      "reviewed_at": "2026-11-27",
+      "review_basis": "İŞKUR asıl formu görsel kontrol; iptal/uzatma ayrıca teyit.",
+      "status": "PLANLI"
+    },
     {
       "id": "pinarhisar-personel-fizyoterapist-2026-11-17",
       "employer": "Pınarhisar Belediyesi Personel Ltd. Şti.",
@@ -833,58 +942,818 @@
   ],
   "candidates": [
     {
-      "url": "https://trabzonism.saglik.gov.tr/TR-398590/yurt-disi-saglik-tesislerinde-gecici-gorevlendirilecek-personel-basvuru-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:36+03:00",
-      "last_seen": "2026-11-27T23:27:36+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "597be1f09fb4d04b8a156e319f4d07bf5765f344d3ce5bd510a37a94100e1129"
+      "url": "https://www.iskur.gov.tr/medya/jrbowypr/11909045.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "905ed65c0ecd8a5ea401755f0559baf31f180d00ae272b785107765760f01a2a"
     },
     {
-      "url": "https://vanism.saglik.gov.tr/TR-396426/kamu-gorevlisi-olup-sozlesmeli-aile-sagligi-calisani-statusune-gecmek-isteyen-personel-basvurusu-bos-birim-listesi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:34+03:00",
-      "last_seen": "2026-11-27T23:27:34+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "04cae5988b416d9ec660625849f9ce0df93c1c6993ca397e6da6627b3e9d493b"
+      "url": "https://www.iskur.gov.tr/medya/3bzby03s/talep-formu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "9a90c7adb715bf9ab408599ed90e4bcf3ef8ff058151f2442715809a463f6aca"
     },
     {
-      "url": "https://vanism.saglik.gov.tr/TR-394190/kamu-gorevlisi-olup-sozlesmeli--aile-sagligi-calisani-statusune-gecmek-isteyen-personel-basvurusu-bos-birim-listesi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:34+03:00",
-      "last_seen": "2026-11-27T23:27:34+03:00",
+      "url": "https://www.iskur.gov.tr/medya/galdnza1/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "a830839cd0bf411930221c34144811f289cdda24dbcf8ff0cd0f194009e24942"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1stbb0dv/29-kas%C4%B1m-isper-istanbul-personel-yoenetim-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "074d91575e5a8a178ce7b0b5b921a47019a1cbb648e02566c639fdb5fb440280"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/wa0j0q1v/isper-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_kurum-d%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "7a78f6a675534c951af60c840f3c972b0cfee4597998919e73bd0860e5fb1d70"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/meokxity/11736653.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "1ba833bbc833c5c5aa68ee400c14a0b0ec6753bb91ab31f027a6393a5d9e0591"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/lydlpq2r/beylikduezue-belediyesi-personel-a%C5%9F_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-beylikduezue-personel-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "343541be59aa8880807c8069ec7616f404d48d8b0eff102e10ed0ce3865649f2"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nlbar5mu/30-kas%C4%B1m-isper-istanbul-personel-yoenetim-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "29ed4cb4a2f63a9a63736e21605dc7fce090ba151530c9105230192a4bf8364a"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/fr3pe513/bakper.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "332f70d00dafbe35569b838366a5ecbe19258decadd84f6d314f51b9800b1dfc"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jcjlag4i/hamidiye-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_muhasebe-personeli-i%C5%9Fkur-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu-hamidiye-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "1c14e2c3ab48fd480ca84b3ea0250338ff85b20d3cd665c51cf994a1447c3e5f"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zi3poe41/ilan.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "c3559495103d4d72b144c6e6fc21502d6c99efe2f927b0a77b37f4a1f6c5167c"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nezfdeag/isper-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_i%C5%9Fkur-tir-%C3%A7ekici-%C5%9Fofoer.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "7b783bf7cc081f73a9e8da25a1e5ae424aeba40f53337fb82f927905909d2a30"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/sjkndlza/kue%C3%A7uek%C3%A7ekmece-in%C5%9Faat-taahhuet-sanve-tic-a%C5%9F-uenvanl%C4%B1-firman%C4%B1n-kurumd%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-talebi-hk_ek_kita%C5%9F-06112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "f00315ca0aaf49776273c198f80f668a92ffff2e3e7ab98fe0cab4aad35717d3"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i0ipwear/11387218.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "ecf9d38c970d3dd9088a28b291821907eb9569a88ecc3c60fa19ad0950e3528e"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hw3l0jam/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-ilan-formu1.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "a78e0a2cde036f9a53d693b6b29301c86945003d8221ed51e70b7af985fdc28a"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_i%C5%9F-ilan%C4%B112.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": "REVIEW_IMAGE",
+      "document_hash": "841d9583356dadf80108d70c629668c15e7014b627f89c491cd3e97d49bef5e7"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/iwhl5f2v/beylikduezue-31-122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
       "document_state": null,
       "document_hash": null
     },
     {
-      "url": "https://vanism.saglik.gov.tr/TR-391728/kamu-gorevlisi-olup-sozlesmeli--aile-sagligi-calisani-statusune-gecmek-isteyen-personel-basvurusu-bos-birim-listesi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:34+03:00",
-      "last_seen": "2026-11-27T23:27:34+03:00",
+      "url": "https://www.iskur.gov.tr/medya/i4sc5v0b/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-ilan-formu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
       "document_state": null,
       "document_hash": null
     },
     {
-      "url": "https://vanism.saglik.gov.tr/TR-337471/personel-kimlik-karti-basvuru-formu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:34+03:00",
-      "last_seen": "2026-11-27T23:27:34+03:00",
+      "url": "https://www.iskur.gov.tr/medya/ol5m10eq/kep-iletisi-personel-al%C4%B1m%C4%B1-hk_ek_personel-al%C4%B1m%C4%B1-ek-93.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
       "document_state": null,
       "document_hash": null
     },
     {
-      "url": "https://kirikkaleism.saglik.gov.tr/TR-397559/eski-hukumlutmy-statusunde-surekli-isci-alimi-icin-kesin-sonuclar.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:33+03:00",
-      "last_seen": "2026-11-27T23:27:33+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "b9641b3eafd8f739fdd10a02bb0bf3363dfcb9ac4ca2240574758e7b12b1a6f3"
+      "url": "https://www.iskur.gov.tr/medya/3mhlp3jy/belpa.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
     },
     {
-      "url": "https://kirikkaleism.saglik.gov.tr/TR-396168/eski-hukumlutmy-statusunde-surekli-isci-alimi-sinav-duyurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:33+03:00",
-      "last_seen": "2026-11-27T23:27:33+03:00",
+      "url": "https://www.iskur.gov.tr/medya/voxma0pe/kep-iletisi-personel-al%C4%B1m%C4%B1-hk_ek_personel-al%C4%B1m%C4%B1-ek-94.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/frmp2ral/belpa-27112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/05smkk2w/etimkent-engelli-buero-i%C5%9F%C3%A7isi-son.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tvjchfjh/etimkent-finans-sorumlusu-son.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yehfpa1t/i%C5%9F-makineleri-tamircisi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/q03dbmel/oto-elektrik%C3%A7isi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yylp4hqx/oto-mekanikeri.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0hajmg4j/fren-tamircisi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1cxhnwyg/a%C4%9F%C4%B1r-vas%C4%B1ta-mekanik.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0qalgnyd/dizel-motor.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jtqf1uzp/dizel-yak%C4%B1t-pompas%C4%B1.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4w3dckon/egzos-tamircisi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/w0cpwxj4/i%C5%9F-makinesi-tamircisi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3j4pegbe/makas%C3%A7%C4%B1-ustas%C4%B1.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/gekltedo/oto-lastik%C3%A7i.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zozbfmz1/radyatoer-tamircisi.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qemhp2ht/ti-b.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xynfas4m/kep-iletisi-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_1-kurumdisiiscialimformu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tdlauui1/kep-iletisi-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_1-kurumdisiiscialimiformu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ji5ljiao/mutlu-mezitli.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xlve1nyr/im-25.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tuwn3xtp/mm-buguen.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/222fib5l/m-s-k-i-p-a-%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yqxoalav/palandoeken-bel-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/oalhthce/%C5%9Fenkaya.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/miqaasf1/oltu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4tfkhntm/makine-teknikeri.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/133obqsy/ara%C5%9Ft%C4%B1rmac%C4%B1.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/blhbwxfg/ara%C5%9Ft%C4%B1rmac%C4%B1-astronom.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/alrgjgmn/afyonkarahisar-bolgiysan-yat%C4%B1r%C4%B1m-a%C5%9F-27112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xbkfkszl/afyonkarahisar-gebeceler-ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k-petrol-pet-ueruen-tem-28112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/0hkjb3zl/afyonkarahisar-oez-nuribey-petrol-ve-petrol-ueruenleri-ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k-temizlik-in%C5%9F-g%C4%B1da-taah-san-ve-tic-ltd-%C5%9Fti-30112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/wospelmj/afyonkarahisar-akhar%C4%B1m-ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k-petrol-petrol-ueruenleri-tem-in%C5%9F-02122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/gatb5ilk/afyonkarahisar-oez-kay%C4%B1han-ta%C5%9F%C4%B1mac%C4%B1l%C4%B1k-pet-pet-ueruen-tem-in%C5%9Fsan-03122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/mzho5tgu/mudanya-imece-g%C4%B1da-tar%C4%B1m-a%C5%9F-24112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hwzldhkq/bursa-kent-yap%C4%B1-imar-bilensan-ve-tic-a%C5%9F-28112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/x2al4vai/bursa-sosyal-dayan%C4%B1%C5%9Fma-ve-yard%C4%B1mla%C5%9Fma-vakf%C4%B1-23112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/q24ja0fc/binted-bursa-insan-kaytaahe%C4%9Fdanhizimar-in%C5%9Fve-tica%C5%9F-30112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ihziv4kq/bursa-izbel-turizm-ve-i%C5%9Fletme-hizsantica%C5%9F-02122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/z3djro15/kep-iletisi-vas%C4%B1fl%C4%B1-vas%C4%B1fs%C4%B1z-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-ilan%C4%B1_ek_1-kurumdisikamuiscialimiilanformu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/xympb2wz/sinkar.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jj5e2trp/ebton-a%C5%9F-personel-al%C4%B1m%C4%B1-ilan-formu_25112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/gfkjqvvg/konyaalt%C4%B1-kaymakaml%C4%B1%C4%9F%C4%B1-sydv-29112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ryicvjwz/kurum-d%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-hk_ek_ek-1.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/4xinja2l/kurum-d%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-hk_ek_ek-2.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1aqkwwfz/kurum-d%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-hk_ek_ek-3.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/y12n2jtc/epson20261123_165250.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/g4sofpyn/buca-imar-ve-in%C5%9F-san-tekn-hizm-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/2vkbmnwu/ba%C4%9F-kent-sa%C4%9F-e%C4%9F-kuelt-san-sos-hizm-tur-in%C5%9F-g%C4%B1da-tar-pet-san-ve-tic-ltd-%C5%9Fti.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ln3bg0oz/izenerji-ins-kayn-bak-on-en-guev-hizm-ila%C3%A7-ve-turz-san-tic-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tiqfmjkl/izelman-gen-hizm-otop-oez-e%C4%9F-dan-itf-sa%C4%9F-hizm-tic-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/kg0bmoep/oren-ordu.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/qtinknae/orbel-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/mezoojth/brnb422008bf6e7_001740.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ojsbhtdu/ilan-kurum-d%C4%B1%C5%9F%C4%B1-kabata%C5%9F-beldperltd%C5%9Fti.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/sihjt24z/pera%C5%9F-denizli-bueyuek%C5%9Fehir-belediyesi-tica%C5%9F-30112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hfsfto4h/denizli-bueyuek%C5%9Fehir-belediyesi-ula%C5%9F%C4%B1m-santic-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/x4ipglyj/denizli-bueyuek%C5%9Fehir-belediyesi-ula%C5%9Fim-a%C5%9F-31122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/e13ctq40/yeni-adana-imar-in%C5%9F-tic-a%C5%9F-4.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/onufe02q/rev-ezine-22-eyluel-destek-29-11-2026ilan-formu-006.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i4zk3sdg/doc09721020261127125343.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3ltcs3am/k%C4%B1rklareli-p%C4%B1narhisar-belediyesi-personel-hizmetleri-ltd-%C5%9Fti-2-3-3.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/lmzkiocm/k%C4%B1rklareli-p%C4%B1narhisar-belediyesi-personel-hizmetleri-ltd-%C5%9Fti-2-3-3.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/h1ke3wx4/maz%C4%B1da%C4%9F%C4%B1-belediyesi-sosyolog.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/oqfdcp0u/maz%C4%B1da%C4%9F%C4%B1-belediyesi-e%C4%9Fitmen.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/unrhb0q5/sivas-buruciye-a%C5%9F-30112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/l1tjk14e/sivas-gemerek-%C3%A7epni-belediyesi-%C3%A7epni-kasabas%C4%B1-san-ve-tic-ltd-%C5%9Fti-30112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/450hjgre/tekirda%C4%9F-bueyuek%C5%9Fehir-belediyesi-personel-a%C5%9F-27112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/n0vihg3d/tekirda%C4%9F-bueyuek%C5%9Fehir-belediyesi-personel-a%C5%9F-27112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/s5xjf0ou/ayd%C4%B1n-yenipazar-belediyesi-personel-ltd%C5%9Fti-27112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/k1yj1ig1/marmara-belediyesi-personel-hizmetleri-ltd-%C5%9Fti-28112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/a4gl4fux/o%C4%9Fuzeli-bel.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/c35b3jyj/pazarcik-sydv.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/tcuepwml/safbel.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/ntojpwri/kastamonu-sydv-01122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/lg0dz3dn/kay-tur-kayseri-turizm-a%C5%9F.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/pvre5o1g/ahbel-29112026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zkjl5api/vezir-imar2.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/yv5jvcya/img20261126_09203041.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/kmqobimx/yomra.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/hjcetukk/kurum-di%C5%9Fi-kamu-i%C5%9F%C3%A7i-alimi-talep-formu-nazimiye-sydv.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
+      "document_state": null,
+      "document_hash": null
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/oa0lclwp/yalova-kaytazdere-belde-turizm-ve-in%C5%9F-san-tic-ltd-%C5%9Fti-01122026.pdf",
+      "classification": "ISKUR_PDF_REVIEW",
+      "first_seen": "2026-11-27T23:31:43+03:00",
+      "last_seen": "2026-11-27T23:31:43+03:00",
       "document_state": null,
       "document_hash": null
     },
@@ -892,383 +1761,119 @@
       "url": "https://yozgatism.saglik.gov.tr/TR-395530/eski-hukumlu--tmy-statusunde-kura-ile-surekli-isci-alimi.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:33+03:00",
-      "last_seen": "2026-11-27T23:27:33+03:00",
+      "last_seen": "2026-11-27T23:31:29+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "1df99fd9e04813072d541ffa29f6d35da51f9e230d2ee843db5f6a9a8ecc2c7e"
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-349584/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-3658-surekli-isci-alim-kurasi-hakkinda-duyuru.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "514f9a937a91dbad380d5005e8ace1609d77391fb4f3f5c21ca5660be2a942f5"
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-341947/eski-hukumlu-surekli-isci-temizlik-gorevlisi-istihdamina-yonelik-sozlu-sinav-nihai-sonucu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-338924/eski-hukumlu--tmy-kapsaminda-alinacak-surekli-isci-temizlik-gorevlisi-personelin-sozlu-sinav-duyurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-335325/ilimizde-istihdam-edilmek-uzere-eski-hukumlutmy-statusunde-temizlik-gorevlisi--alimi-icin-yapilacak-olan-sozlu-sinavina-alinacak-adaylarin-dikkatine.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-334349/usak-ili-eski-hukumlutmy-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlar-statusunde-3-uc-kisilik-surekli-isci-temizlik-gorevlisi-alimi-noter-kurasi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": null,
-      "document_hash": null
+      "document_hash": "70c269cea2524e9baa556475b767ced9899b91e9ce9e9967137e335b52427904"
     },
     {
       "url": "https://usakism.saglik.gov.tr/TR-332792/usak--ili-eski-hukumlutmy-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlar-statusunde-3--uc-kisilik-surekli-isci-temizlik-gorevlisi-istihdami.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:31+03:00",
-      "last_seen": "2026-11-27T23:27:31+03:00",
-      "document_state": null,
-      "document_hash": null
+      "last_seen": "2026-11-27T23:31:27+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "385987ae7aa0ee0f9e6fb21ef05b83346fbfc8f7dae0b1d00862d7e26248a3bf"
     },
     {
       "url": "https://nevsehirism.saglik.gov.tr/TR-395048/nevsehir-ili-eski-hukumlutmy-statusunde-1-surekli-isci-temizlik-gorevlisi-istihdami.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:29+03:00",
-      "last_seen": "2026-11-27T23:27:29+03:00",
+      "last_seen": "2026-11-27T23:31:24+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "8ed75014f414f226df877494d19eebaff4578a05e2ef975c5fc77f72e7c00b05"
-    },
-    {
-      "url": "https://orduism.saglik.gov.tr/TR-387185/2026-yili-surekli-isci-eski-hukumlutmy-alimi-kurasi-itiraz-sonuclari.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:29+03:00",
-      "last_seen": "2026-11-27T23:27:29+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "5fab172eba65b6ebf1a7355cad421580ac8ec1c0b3f5d3e14c600f74bc09c06f"
-    },
-    {
-      "url": "https://orduism.saglik.gov.tr/TR-385525/2026-yili-saglik-hizmetleri-ve-yardimci-saglik-hizmetleri-harici-personel-icin-diger-illere-ait-haziran-temmuz-donemi-tayin-ilanlari.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:29+03:00",
-      "last_seen": "2026-11-27T23:27:29+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://orduism.saglik.gov.tr/TR-382683/2026-yili-surekli-isci-eski-hukumlutmy-alimi-sozlu-sinav.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:29+03:00",
-      "last_seen": "2026-11-27T23:27:29+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://orduism.saglik.gov.tr/TR-380030/2026-yili-surekli-isci-eski-hukumlutmy-alimi-kurasi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:29+03:00",
-      "last_seen": "2026-11-27T23:27:29+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://malatyaism.saglik.gov.tr/TR-396151/malatya-ili-surekli-isci-eski-hukumlu-temizlik-personeli-3-uc-kontenjan-yedek-alimi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:27+03:00",
-      "last_seen": "2026-11-27T23:27:27+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "4db5717c5afa774d4dde437465291af60806f65b19637fbc73a832c7b1bc9c3c"
-    },
-    {
-      "url": "https://malatyaism.saglik.gov.tr/TR-388130/3-uc--surekli-isci-eski-hukumlu--tmy-alimi-atamaya-esas-evrak-inceleme-komisyon-sonucu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:27+03:00",
-      "last_seen": "2026-11-27T23:27:27+03:00",
-      "document_state": null,
-      "document_hash": null
+      "document_hash": "6a794437aea055a6ab30ddad6d0f4799d53950f177d8a6bc18827b0b658b8ec4"
     },
     {
       "url": "https://giresunism.saglik.gov.tr/TR-396186/2026-yili-eski-hukumlu--tmy-statusunde-surekli-isci-istihdam-ilani.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:23+03:00",
-      "last_seen": "2026-11-27T23:27:23+03:00",
+      "last_seen": "2026-11-27T23:31:19+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "8c7ccc4aa53e78377d37ece187370daafebd429bf8c4da2baaebcbfaceb4b900"
-    },
-    {
-      "url": "https://personel.ticaret.gov.tr/duyurular/14-kasim-2025-tarihli-personel-alim-ilani-basvuru-ve-yerlestirme-sonuclarina-iliskin-duyuru-17-12-2025",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:23+03:00",
-      "last_seen": "2026-11-27T23:27:23+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "171eefd133fd37cadf21877d5a03c2cb7335b88b890d86c34f58d1da52222e47"
-    },
-    {
-      "url": "https://personel.ticaret.gov.tr/duyurular/personel-alimi-duyurusu-14-11-2025",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:23+03:00",
-      "last_seen": "2026-11-27T23:27:23+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://personel.ticaret.gov.tr/duyurular/988-kisilik-personel-alim-ilani-kapsaminda-yerlestirme-sonuclarina-iliskin-duyuru-21-4-20250",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:23+03:00",
-      "last_seen": "2026-11-27T23:27:23+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://personel.ticaret.gov.tr/duyurular/personel-alim-duyurusu-14-03-2025",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:23+03:00",
-      "last_seen": "2026-11-27T23:27:23+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://canakkaleism.saglik.gov.tr/TR-397268/ilimiz-kamu-kurum-ve-kuruluslarinda-calistirilmak-uzere-eski-hukumlu-veya-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlarin-isci-olarak-alinmasi-hk.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:19+03:00",
-      "last_seen": "2026-11-27T23:27:19+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "952347aa27b2a22618173011617c7f7a17f5379ec82532d1f4b13224d5f45847"
+      "document_hash": "474fbeca35667953d06ee7253e770d6a91114cec475db04227398acc3182f144"
     },
     {
       "url": "https://bursaism.saglik.gov.tr/TR-397318/eski-hukumlutmy-kapsaminda-alinacak-personel-duyurusu.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:19+03:00",
-      "last_seen": "2026-11-27T23:27:19+03:00",
+      "last_seen": "2026-11-27T23:31:16+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "63c66dd5868e5aecc31e2b1977eeffac3a53bfd78f7614bb4cec3ba5017cf46e"
+      "document_hash": "0a99762fb874735004dab0a2eb6508e9157dc09e37c22baa550022eded74e886"
     },
     {
-      "url": "https://ispartaism.saglik.gov.tr/TR-313352/11317-surekli-isci-yedek-alimi.html",
+      "url": "https://canakkaleism.saglik.gov.tr/TR-397268/ilimiz-kamu-kurum-ve-kuruluslarinda-calistirilmak-uzere-eski-hukumlu-veya-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlarin-isci-olarak-alinmasi-hk.html",
       "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
+      "first_seen": "2026-11-27T23:27:19+03:00",
+      "last_seen": "2026-11-27T23:31:15+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "fbf547bee572e1291b023fa4c532e1bcd8fc3c665b50ea9b43b2f8f27f3011e2"
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-271027/eski-hukumlu-tmy-surekli-isci-alimi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-138747/saglik-hizmetleri-ve-yardimci-saglik-hizmetleri-sinifi-disi-personel-2019-yili-haziran-temmuz-donemi-iller-arasi-naklen-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-131612/surekli-isci-alimi-sozlu-sinav-nihai-sonuclari.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-119979/surekli-isci-alimi-ile-ilgili-mulakat-duyurusu---onemli.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-43932/surekli-isci-kadrolari-is-basvurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-119082/mudurlugumuz-birimlerinde-istihdam-edilmek-uzere-sozlu-sinava-alinacak-surekli-isci-adaylari-icin-istenilen-basvuru-evraklari-ve-basvuru-tarihleri-hakkinda-duyuru.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "4dd69f946fee233e5e75349c4efa3a4919c300bc79fbf1c490ea344e05b6236e"
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-119259/mudurlugumuz-birimlerinde-istihdam-edilmek-uzere-surekli-isci-adaylari-listeleri-ve-basvuru-tarihleri-hakkinda-duyuru.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
+      "document_hash": "8a61007de86e1bf3bded06b162c045fcf952529012e3d14b182873d681c95550"
     },
     {
       "url": "https://diyarbakirism.saglik.gov.tr/TR-119481/surekli-isci-alimi-ambulans-surucusu-adaylarinin-dikkatine.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
+      "last_seen": "2026-11-27T23:31:11+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "5b55ab458b7e842a0d7f1922c0bd32870e9379933da620585ef0ee4db9b05d49"
     },
     {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-130605/surekli-isci-sonuc-ilani.html",
+      "url": "https://ispartaism.saglik.gov.tr/TR-271027/eski-hukumlu-tmy-surekli-isci-alimi-ilani.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
+      "last_seen": "2026-11-27T23:31:09+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "96b343e37384c23c1896ce5a13b4067c2ff20693ce978bcf8933479038aabc23"
     },
     {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-162474/25-26-ekim-2018-tarihinde-bakanligimizca-yapilan-kura-neticesinde-surekli-isci-yedek-basvurulari-2-yedek-alimi.html",
+      "url": "https://ispartaism.saglik.gov.tr/TR-43932/surekli-isci-kadrolari-is-basvurusu.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-160138/25-26-ekim-2018-tarihinde-bakanligimizca-yapilan-kura-neticesinde-surekli-isci-yedek-basvurulari.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-226607/mudurlugumuze-bagli-halk-sagligi-hizmetleri-baskanliginin-ihtiyaci-olan-isci-kiyafeti--alimi-isi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-303049/2024-yili-subat-donemi-il-ici-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-293396/2023-yili-kasim-donemi-il-ici-mazeret-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-288070/2023-yili-eylul-donemi-il-ici-personel-atama-kurasi-ilani-yeni-duyuru.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-287760/2023-yili-eylul-donemi-il-ici-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-280666/2023-yili-mayis-donemi-il-ici-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-266325/2022-yili-aralik-donemi-il-ici-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-254176/2022-yili-2donem-il-ici-personel-atama-kurasi-ilani.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:17+03:00",
-      "last_seen": "2026-11-27T23:27:17+03:00",
-      "document_state": null,
-      "document_hash": null
+      "last_seen": "2026-11-27T23:31:09+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "f031cef5199651e72346040c46261a107b73ea9e9bd7dce190b0e6145fd0b9d9"
     },
     {
       "url": "https://aksarayism.saglik.gov.tr/TR-119176/aksaray-il-saglik-mudurlugu-surekli-isci-alimi-duyurusu.html",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:16+03:00",
-      "last_seen": "2026-11-27T23:27:16+03:00",
+      "last_seen": "2026-11-27T23:31:07+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "faae4ec1e972449828346aebf6278fe3908bc232a1172f06963c9dd861dbe9cf"
-    },
-    {
-      "url": "https://ankaraism.saglik.gov.tr/TR-394943/2026-1-14-eski-hukumlutmy-kapsaminda-surekli-isci-temizlik-gorevlisi-yedek-alimi-atamaya-esas-belgelerin-teslimi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:12+03:00",
-      "last_seen": "2026-11-27T23:27:12+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "c36aeafce5f2477820ec94bda0f0bec4a074d8ce89c8bb7fe92814af8577a372"
-    },
-    {
-      "url": "https://antalyaism.saglik.gov.tr/TR-397922/2026-yili-28-eski-hukumlutmy-statusunde-surekli-isci-temizlik-gorevlisi-alima-iliskin-sozlu-mulakat-durumu-hakkinda.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:12+03:00",
-      "last_seen": "2026-11-27T23:27:12+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "5e1716ddcf410e35b9ae2d962342ad69236715395731fa04030619f7c10b5a0d"
+      "document_hash": "9d966d7963032bc554c0ebfbf8140082bfdc599c54d9e99eba512dbe815f84b0"
     },
     {
       "url": "https://www.uab.gov.tr/duyurular/kiyi-emniyeti-genel-mueduerluegue-tuerkiye-is-kurumu-uezerinden-suerekli-isci-alim-duyurusu/",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:09+03:00",
-      "last_seen": "2026-11-27T23:27:09+03:00",
+      "last_seen": "2026-11-27T23:31:12+03:00",
       "document_state": "REVIEW_HTML",
-      "document_hash": "1d46da921b48c0b283dd4e3959a3b1ccb02a210d67ad08a0057148fcf5462dd2"
+      "document_hash": "7cf245711b2fad954e417e1df791289f3fb2ec0a263e91d1670a5bcd63c90939"
     },
     {
       "url": "https://www.uab.gov.tr/duyurular/karayollari-genel-mueduerlueguene-bagli-isyerlerine-50-isci-personel-alimi/",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:09+03:00",
-      "last_seen": "2026-11-27T23:27:09+03:00",
-      "document_state": null,
-      "document_hash": null
+      "last_seen": "2026-11-27T23:31:12+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "8e5cd48f144d0f610de26bb2939113a223b467bc88a5f7588cbf80ad0cb18ea5"
     },
     {
       "url": "https://www.uab.gov.tr/duyurular/kiyi-emniyeti-genel-mueduerluegue-tuerkiye-is-kurumu-iskur-uezerinden-suerekli-isci-alim-duyurusu-7/",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:09+03:00",
-      "last_seen": "2026-11-27T23:27:09+03:00",
-      "document_state": null,
+      "last_seen": "2026-11-27T23:31:12+03:00",
+      "document_state": "ERROR",
       "document_hash": null
+    },
+    {
+      "url": "https://www.pinarhisar.bel.tr/isci-kadrosuna-operator-greyder-operatoru-alimina-iliskin-duruyu/1331/",
+      "classification": "INCELENECEK",
+      "first_seen": "2026-11-27T23:26:57+03:00",
+      "last_seen": "2026-11-27T23:30:45+03:00",
+      "document_state": "REVIEW_HTML",
+      "document_hash": "5b23eaf70f60d090b13190c0e34cfd1c154a06542d7cfdd298248991b48ff021"
     },
     {
       "url": "https://www.uab.gov.tr/duyurular/karayollari-genel-mueduerluegue-personel-dairesi-baskanligi-aciktan-personel-alim-ilani/",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:09+03:00",
-      "last_seen": "2026-11-27T23:27:09+03:00",
+      "last_seen": "2026-11-27T23:31:12+03:00",
       "document_state": null,
       "document_hash": null
     },
@@ -1276,135 +1881,185 @@
       "url": "https://www.uab.gov.tr/duyurular/kiyi-emniyeti-genel-mueduerluegue-tuerkiye-is-kurumu-iskur-uezerinden-suerekli-isci-alim-duyurusu-6/",
       "classification": "INCELENECEK",
       "first_seen": "2026-11-27T23:27:09+03:00",
-      "last_seen": "2026-11-27T23:27:09+03:00",
+      "last_seen": "2026-11-27T23:31:12+03:00",
       "document_state": null,
       "document_hash": null
-    },
-    {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/2025-yili-engelli-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlarin-tmy-surekli-isci-temizlik-gorevlisi-olarak-istihdam-edilmesine-yonelik-duyuru/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:03+03:00",
-      "last_seen": "2026-11-27T23:27:03+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "445b5bd6d54023bbb655cb48da17d6999f0715d8409b0a20860711cebb5fc0f9"
-    },
-    {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/aile-ve-sosyal-hizmetler-bakanligi-engelli-eski-hukumlu-tmy-kapsaminda-surekli-isci-alim-ilani/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:03+03:00",
-      "last_seen": "2026-11-27T23:27:03+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/2024-1-alim-sonuclari-aciklanmasi/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:03+03:00",
-      "last_seen": "2026-11-27T23:27:03+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/duyuru13/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:03+03:00",
-      "last_seen": "2026-11-27T23:27:03+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/duyuru11/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:03+03:00",
-      "last_seen": "2026-11-27T23:27:03+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:02+03:00",
-      "last_seen": "2026-11-27T23:27:02+03:00",
-      "document_state": "REVIEW_TEXT",
-      "document_hash": "9ad9acb41c6753aee87a8ae81fde492bbe104d31901d335e12c6bd1af73617f2"
-    },
-    {
-      "url": "https://www.csgb.gov.tr/duyurular/05-10-2023/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:01+03:00",
-      "last_seen": "2026-11-27T23:27:01+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "6f3557ac663b3e074d7d057b3a36075edd6d0e8d16a2ab106d5e2d1bb089defb"
-    },
-    {
-      "url": "https://www.csgb.gov.tr/duyurular/10-05-2023/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:27:01+03:00",
-      "last_seen": "2026-11-27T23:27:01+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://saglik.gov.tr/TR-10730/hizmet-alimlarinda-calistirilacak-isci-sayisinin-tespiti-ve-ongorulecek-ucretler-2-hakkinda-200964-sira-nolu-genelge-ve-ekleri.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:59+03:00",
-      "last_seen": "2026-11-27T23:26:59+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://saglik.gov.tr/TR-10723/12052009-tarih-ve-32-sayili-hizmet-alimlarinda-calistirilacak-isci-sayisinin-tespiti-ve-ongorulecek-ucretler-ile-ilgili-200932-genelge-strateji-gelistirme-baskanligi.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:59+03:00",
-      "last_seen": "2026-11-27T23:26:59+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:59+03:00",
-      "last_seen": "2026-11-27T23:26:59+03:00",
-      "document_state": null,
-      "document_hash": null
-    },
-    {
-      "url": "https://khgm.saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:58+03:00",
-      "last_seen": "2026-11-27T23:26:58+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "aad0818dd47976b680242a1649a96a1f686c89740d48993daf6b8cd67399edc1"
-    },
-    {
-      "url": "https://yhgm.saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:57+03:00",
-      "last_seen": "2026-11-27T23:26:59+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "aad0818dd47976b680242a1649a96a1f686c89740d48993daf6b8cd67399edc1"
-    },
-    {
-      "url": "https://www.pinarhisar.bel.tr/isci-kadrosuna-operator-greyder-operatoru-alimina-iliskin-duruyu/1331/",
-      "classification": "INCELENECEK",
-      "first_seen": "2026-11-27T23:26:57+03:00",
-      "last_seen": "2026-11-27T23:26:57+03:00",
-      "document_state": "REVIEW_HTML",
-      "document_hash": "4aeabd5e8b6b97d045aa455adb482da35785b67f35fecac791fe096d09ab4b9a"
     }
   ],
   "candidate_changes": [
     {
-      "url": "https://trabzonism.saglik.gov.tr/TR-398590/yurt-disi-saglik-tesislerinde-gecici-gorevlendirilecek-personel-basvuru-ilani.html",
+      "url": "https://www.iskur.gov.tr/medya/r1cpqc3w/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_i%C5%9F-ilan%C4%B112.pdf",
       "kind": "DOCUMENT_OBSERVED",
-      "hash": "597be1f09fb4d04b8a156e319f4d07bf5765f344d3ce5bd510a37a94100e1129",
-      "seen": "2026-11-27T23:27:36+03:00"
+      "hash": "841d9583356dadf80108d70c629668c15e7014b627f89c491cd3e97d49bef5e7",
+      "seen": "2026-11-27T23:31:43+03:00"
     },
     {
-      "url": "https://vanism.saglik.gov.tr/TR-396426/kamu-gorevlisi-olup-sozlesmeli-aile-sagligi-calisani-statusune-gecmek-isteyen-personel-basvurusu-bos-birim-listesi.html",
+      "url": "https://www.iskur.gov.tr/medya/hw3l0jam/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-ilan-formu1.pdf",
       "kind": "DOCUMENT_OBSERVED",
-      "hash": "04cae5988b416d9ec660625849f9ce0df93c1c6993ca397e6da6627b3e9d493b",
-      "seen": "2026-11-27T23:27:34+03:00"
+      "hash": "a78e0a2cde036f9a53d693b6b29301c86945003d8221ed51e70b7af985fdc28a",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/i0ipwear/11387218.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "ecf9d38c970d3dd9088a28b291821907eb9569a88ecc3c60fa19ad0950e3528e",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/sjkndlza/kue%C3%A7uek%C3%A7ekmece-in%C5%9Faat-taahhuet-sanve-tic-a%C5%9F-uenvanl%C4%B1-firman%C4%B1n-kurumd%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-talebi-hk_ek_kita%C5%9F-06112026.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "f00315ca0aaf49776273c198f80f668a92ffff2e3e7ab98fe0cab4aad35717d3",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nezfdeag/isper-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_i%C5%9Fkur-tir-%C3%A7ekici-%C5%9Fofoer.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "7b783bf7cc081f73a9e8da25a1e5ae424aeba40f53337fb82f927905909d2a30",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/zi3poe41/ilan.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "c3559495103d4d72b144c6e6fc21502d6c99efe2f927b0a77b37f4a1f6c5167c",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jcjlag4i/hamidiye-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_muhasebe-personeli-i%C5%9Fkur-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu-hamidiye-a%C5%9F.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "1c14e2c3ab48fd480ca84b3ea0250338ff85b20d3cd665c51cf994a1447c3e5f",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/fr3pe513/bakper.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "332f70d00dafbe35569b838366a5ecbe19258decadd84f6d314f51b9800b1dfc",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/nlbar5mu/30-kas%C4%B1m-isper-istanbul-personel-yoenetim-a%C5%9F.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "29ed4cb4a2f63a9a63736e21605dc7fce090ba151530c9105230192a4bf8364a",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/lydlpq2r/beylikduezue-belediyesi-personel-a%C5%9F_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1-beylikduezue-personel-a%C5%9F.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "343541be59aa8880807c8069ec7616f404d48d8b0eff102e10ed0ce3865649f2",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/meokxity/11736653.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "1ba833bbc833c5c5aa68ee400c14a0b0ec6753bb91ab31f027a6393a5d9e0591",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/wa0j0q1v/isper-kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formlar%C4%B1-hk_ek_kurum-d%C4%B1%C5%9F%C4%B1-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "7a78f6a675534c951af60c840f3c972b0cfee4597998919e73bd0860e5fb1d70",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/1stbb0dv/29-kas%C4%B1m-isper-istanbul-personel-yoenetim-a%C5%9F.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "074d91575e5a8a178ce7b0b5b921a47019a1cbb648e02566c639fdb5fb440280",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/galdnza1/kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m%C4%B1_ek_kurum-d%C4%B1%C5%9F%C4%B1-kamu-i%C5%9F%C3%A7i-al%C4%B1m-ilan-formu.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "a830839cd0bf411930221c34144811f289cdda24dbcf8ff0cd0f194009e24942",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/3bzby03s/talep-formu.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "9a90c7adb715bf9ab408599ed90e4bcf3ef8ff058151f2442715809a463f6aca",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://www.iskur.gov.tr/medya/jrbowypr/11909045.pdf",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "905ed65c0ecd8a5ea401755f0559baf31f180d00ae272b785107765760f01a2a",
+      "seen": "2026-11-27T23:31:43+03:00"
+    },
+    {
+      "url": "https://yozgatism.saglik.gov.tr/TR-395530/eski-hukumlu--tmy-statusunde-kura-ile-surekli-isci-alimi.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "70c269cea2524e9baa556475b767ced9899b91e9ce9e9967137e335b52427904",
+      "seen": "2026-11-27T23:31:29+03:00"
+    },
+    {
+      "url": "https://usakism.saglik.gov.tr/TR-332792/usak--ili-eski-hukumlutmy-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlar-statusunde-3--uc-kisilik-surekli-isci-temizlik-gorevlisi-istihdami.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "385987ae7aa0ee0f9e6fb21ef05b83346fbfc8f7dae0b1d00862d7e26248a3bf",
+      "seen": "2026-11-27T23:31:27+03:00"
+    },
+    {
+      "url": "https://nevsehirism.saglik.gov.tr/TR-395048/nevsehir-ili-eski-hukumlutmy-statusunde-1-surekli-isci-temizlik-gorevlisi-istihdami.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "6a794437aea055a6ab30ddad6d0f4799d53950f177d8a6bc18827b0b658b8ec4",
+      "seen": "2026-11-27T23:31:24+03:00"
+    },
+    {
+      "url": "https://giresunism.saglik.gov.tr/TR-396186/2026-yili-eski-hukumlu--tmy-statusunde-surekli-isci-istihdam-ilani.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "474fbeca35667953d06ee7253e770d6a91114cec475db04227398acc3182f144",
+      "seen": "2026-11-27T23:31:19+03:00"
+    },
+    {
+      "url": "https://bursaism.saglik.gov.tr/TR-397318/eski-hukumlutmy-kapsaminda-alinacak-personel-duyurusu.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "0a99762fb874735004dab0a2eb6508e9157dc09e37c22baa550022eded74e886",
+      "seen": "2026-11-27T23:31:16+03:00"
+    },
+    {
+      "url": "https://canakkaleism.saglik.gov.tr/TR-397268/ilimiz-kamu-kurum-ve-kuruluslarinda-calistirilmak-uzere-eski-hukumlu-veya-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlarin-isci-olarak-alinmasi-hk.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "8a61007de86e1bf3bded06b162c045fcf952529012e3d14b182873d681c95550",
+      "seen": "2026-11-27T23:31:15+03:00"
+    },
+    {
+      "url": "https://www.uab.gov.tr/duyurular/karayollari-genel-mueduerlueguene-bagli-isyerlerine-50-isci-personel-alimi/",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "8e5cd48f144d0f610de26bb2939113a223b467bc88a5f7588cbf80ad0cb18ea5",
+      "seen": "2026-11-27T23:31:12+03:00"
+    },
+    {
+      "url": "https://www.uab.gov.tr/duyurular/kiyi-emniyeti-genel-mueduerluegue-tuerkiye-is-kurumu-uezerinden-suerekli-isci-alim-duyurusu/",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "7cf245711b2fad954e417e1df791289f3fb2ec0a263e91d1670a5bcd63c90939",
+      "seen": "2026-11-27T23:31:12+03:00"
+    },
+    {
+      "url": "https://diyarbakirism.saglik.gov.tr/TR-119481/surekli-isci-alimi-ambulans-surucusu-adaylarinin-dikkatine.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "5b55ab458b7e842a0d7f1922c0bd32870e9379933da620585ef0ee4db9b05d49",
+      "seen": "2026-11-27T23:31:11+03:00"
+    },
+    {
+      "url": "https://ispartaism.saglik.gov.tr/TR-43932/surekli-isci-kadrolari-is-basvurusu.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "f031cef5199651e72346040c46261a107b73ea9e9bd7dce190b0e6145fd0b9d9",
+      "seen": "2026-11-27T23:31:09+03:00"
+    },
+    {
+      "url": "https://ispartaism.saglik.gov.tr/TR-271027/eski-hukumlu-tmy-surekli-isci-alimi-ilani.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "96b343e37384c23c1896ce5a13b4067c2ff20693ce978bcf8933479038aabc23",
+      "seen": "2026-11-27T23:31:09+03:00"
+    },
+    {
+      "url": "https://aksarayism.saglik.gov.tr/TR-119176/aksaray-il-saglik-mudurlugu-surekli-isci-alimi-duyurusu.html",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "9d966d7963032bc554c0ebfbf8140082bfdc599c54d9e99eba512dbe815f84b0",
+      "seen": "2026-11-27T23:31:07+03:00"
+    },
+    {
+      "url": "https://www.pinarhisar.bel.tr/isci-kadrosuna-operator-greyder-operatoru-alimina-iliskin-duruyu/1331/",
+      "kind": "DOCUMENT_OBSERVED",
+      "hash": "5b23eaf70f60d090b13190c0e34cfd1c154a06542d7cfdd298248991b48ff021",
+      "seen": "2026-11-27T23:30:45+03:00"
     },
     {
       "url": "https://yozgatism.saglik.gov.tr/TR-395530/eski-hukumlu--tmy-statusunde-kura-ile-surekli-isci-alimi.html",
@@ -1413,40 +2068,10 @@
       "seen": "2026-11-27T23:27:33+03:00"
     },
     {
-      "url": "https://kirikkaleism.saglik.gov.tr/TR-397559/eski-hukumlutmy-statusunde-surekli-isci-alimi-icin-kesin-sonuclar.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "b9641b3eafd8f739fdd10a02bb0bf3363dfcb9ac4ca2240574758e7b12b1a6f3",
-      "seen": "2026-11-27T23:27:33+03:00"
-    },
-    {
-      "url": "https://usakism.saglik.gov.tr/TR-349584/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-3658-surekli-isci-alim-kurasi-hakkinda-duyuru.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "514f9a937a91dbad380d5005e8ace1609d77391fb4f3f5c21ca5660be2a942f5",
-      "seen": "2026-11-27T23:27:31+03:00"
-    },
-    {
-      "url": "https://orduism.saglik.gov.tr/TR-387185/2026-yili-surekli-isci-eski-hukumlutmy-alimi-kurasi-itiraz-sonuclari.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "5fab172eba65b6ebf1a7355cad421580ac8ec1c0b3f5d3e14c600f74bc09c06f",
-      "seen": "2026-11-27T23:27:29+03:00"
-    },
-    {
       "url": "https://nevsehirism.saglik.gov.tr/TR-395048/nevsehir-ili-eski-hukumlutmy-statusunde-1-surekli-isci-temizlik-gorevlisi-istihdami.html",
       "kind": "DOCUMENT_OBSERVED",
       "hash": "8ed75014f414f226df877494d19eebaff4578a05e2ef975c5fc77f72e7c00b05",
       "seen": "2026-11-27T23:27:29+03:00"
-    },
-    {
-      "url": "https://malatyaism.saglik.gov.tr/TR-396151/malatya-ili-surekli-isci-eski-hukumlu-temizlik-personeli-3-uc-kontenjan-yedek-alimi.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "4db5717c5afa774d4dde437465291af60806f65b19637fbc73a832c7b1bc9c3c",
-      "seen": "2026-11-27T23:27:27+03:00"
-    },
-    {
-      "url": "https://personel.ticaret.gov.tr/duyurular/14-kasim-2025-tarihli-personel-alim-ilani-basvuru-ve-yerlestirme-sonuclarina-iliskin-duyuru-17-12-2025",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "171eefd133fd37cadf21877d5a03c2cb7335b88b890d86c34f58d1da52222e47",
-      "seen": "2026-11-27T23:27:23+03:00"
     },
     {
       "url": "https://giresunism.saglik.gov.tr/TR-396186/2026-yili-eski-hukumlu--tmy-statusunde-surekli-isci-istihdam-ilani.html",
@@ -1467,34 +2092,10 @@
       "seen": "2026-11-27T23:27:19+03:00"
     },
     {
-      "url": "https://diyarbakirism.saglik.gov.tr/TR-119082/mudurlugumuz-birimlerinde-istihdam-edilmek-uzere-sozlu-sinava-alinacak-surekli-isci-adaylari-icin-istenilen-basvuru-evraklari-ve-basvuru-tarihleri-hakkinda-duyuru.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "4dd69f946fee233e5e75349c4efa3a4919c300bc79fbf1c490ea344e05b6236e",
-      "seen": "2026-11-27T23:27:17+03:00"
-    },
-    {
-      "url": "https://ispartaism.saglik.gov.tr/TR-313352/11317-surekli-isci-yedek-alimi.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "fbf547bee572e1291b023fa4c532e1bcd8fc3c665b50ea9b43b2f8f27f3011e2",
-      "seen": "2026-11-27T23:27:17+03:00"
-    },
-    {
       "url": "https://aksarayism.saglik.gov.tr/TR-119176/aksaray-il-saglik-mudurlugu-surekli-isci-alimi-duyurusu.html",
       "kind": "DOCUMENT_OBSERVED",
       "hash": "faae4ec1e972449828346aebf6278fe3908bc232a1172f06963c9dd861dbe9cf",
       "seen": "2026-11-27T23:27:16+03:00"
-    },
-    {
-      "url": "https://antalyaism.saglik.gov.tr/TR-397922/2026-yili-28-eski-hukumlutmy-statusunde-surekli-isci-temizlik-gorevlisi-alima-iliskin-sozlu-mulakat-durumu-hakkinda.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "5e1716ddcf410e35b9ae2d962342ad69236715395731fa04030619f7c10b5a0d",
-      "seen": "2026-11-27T23:27:12+03:00"
-    },
-    {
-      "url": "https://ankaraism.saglik.gov.tr/TR-394943/2026-1-14-eski-hukumlutmy-kapsaminda-surekli-isci-temizlik-gorevlisi-yedek-alimi-atamaya-esas-belgelerin-teslimi.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "c36aeafce5f2477820ec94bda0f0bec4a074d8ce89c8bb7fe92814af8577a372",
-      "seen": "2026-11-27T23:27:12+03:00"
     },
     {
       "url": "https://www.uab.gov.tr/duyurular/kiyi-emniyeti-genel-mueduerluegue-tuerkiye-is-kurumu-uezerinden-suerekli-isci-alim-duyurusu/",
@@ -1503,42 +2104,15 @@
       "seen": "2026-11-27T23:27:09+03:00"
     },
     {
-      "url": "https://www.aile.gov.tr/pgm/duyurular/2025-yili-engelli-eski-hukumlu-terorle-mucadelede-malul-sayilmayacak-sekilde-yaralananlarin-tmy-surekli-isci-temizlik-gorevlisi-olarak-istihdam-edilmesine-yonelik-duyuru/",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "445b5bd6d54023bbb655cb48da17d6999f0715d8409b0a20860711cebb5fc0f9",
-      "seen": "2026-11-27T23:27:03+03:00"
-    },
-    {
-      "url": "https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "9ad9acb41c6753aee87a8ae81fde492bbe104d31901d335e12c6bd1af73617f2",
-      "seen": "2026-11-27T23:27:02+03:00"
-    },
-    {
-      "url": "https://www.csgb.gov.tr/duyurular/05-10-2023/",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "6f3557ac663b3e074d7d057b3a36075edd6d0e8d16a2ab106d5e2d1bb089defb",
-      "seen": "2026-11-27T23:27:01+03:00"
-    },
-    {
-      "url": "https://khgm.saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "aad0818dd47976b680242a1649a96a1f686c89740d48993daf6b8cd67399edc1",
-      "seen": "2026-11-27T23:26:58+03:00"
-    },
-    {
-      "url": "https://yhgm.saglik.gov.tr/TR-127037/2027-yili-yurt-disi-saglik-tesisleri-personel-gorevlendirme-basvurusu.html",
-      "kind": "DOCUMENT_OBSERVED",
-      "hash": "aad0818dd47976b680242a1649a96a1f686c89740d48993daf6b8cd67399edc1",
-      "seen": "2026-11-27T23:26:57+03:00"
-    },
-    {
       "url": "https://www.pinarhisar.bel.tr/isci-kadrosuna-operator-greyder-operatoru-alimina-iliskin-duruyu/1331/",
       "kind": "DOCUMENT_OBSERVED",
       "hash": "4aeabd5e8b6b97d045aa455adb482da35785b67f35fecac791fe096d09ab4b9a",
       "seen": "2026-11-27T23:26:57+03:00"
     }
   ],
+  "candidate_total_current": 118,
+  "candidate_export_limit": 300,
+  "historical_candidates": 172,
   "scan_complete": true,
   "warning": "Candidate discovery only; no complete coverage or automatic verification. Seed jobs require fresh official cancellation and deadline checks."
 }
