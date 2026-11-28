@@ -1,53 +1,12 @@
-name: Kamu Isci Radar
+# Retired 2026-11-28: user requested GitHub-independent operation.
+# Prior scanner configuration remains in Git history for recovery only.
+name: Kamu Isci Radar (retired)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '12 * * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'radar.py'
-      - 'sources.json'
-      - 'requirements.txt'
-      - 'verified_seed.json'
-      - '.github/workflows/radar.yml'
-permissions:
-  contents: write
-concurrency:
-  group: kamu-isci-radar
-  cancel-in-progress: false
+permissions: {}
 jobs:
-  scan:
+  disabled:
+    if: ${{ false }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
-      - name: Initialize persistent state
-        run: |
-          python -m py_compile radar.py
-          python radar.py import-reviewed verified_seed.json
-      - name: Discover official announcements
-        id: discovery
-        continue-on-error: true
-        run: timeout --signal=TERM 18m python radar.py scan --workers 6 --max-docs 3
-      - name: Export result
-        if: always()
-        run: python radar.py report
-      - name: Save persistent state and feed
-        if: always()
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add radar.sqlite current.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update public notice discovery state'
-            git push origin HEAD:main
-          fi
-      - name: Surface interrupted scan
-        if: steps.discovery.outcome == 'failure'
-        run: exit 1
+      - run: echo "Retired"
